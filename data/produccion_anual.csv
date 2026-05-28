@@ -1,0 +1,45 @@
+id,nombre,categoria,año,volumen_produccion,unidad,valor_exportacion_musd,empleos_directos
+tequila,Tequila,Bebida,2000,104000000,litros,732,70000
+tequila,Tequila,Bebida,2005,150000000,litros,1050,85000
+tequila,Tequila,Bebida,2010,224000000,litros,1640,110000
+tequila,Tequila,Bebida,2015,281000000,litros,2200,150000
+tequila,Tequila,Bebida,2019,395000000,litros,3020,190000
+tequila,Tequila,Bebida,2020,357000000,litros,2640,175000
+tequila,Tequila,Bebida,2022,561000000,litros,4200,250000
+tequila,Tequila,Bebida,2023,578000000,litros,4500,260000
+mezcal,Mezcal,Bebida,2010,500000,litros,12,8000
+mezcal,Mezcal,Bebida,2015,2300000,litros,45,18000
+mezcal,Mezcal,Bebida,2018,5700000,litros,140,30000
+mezcal,Mezcal,Bebida,2020,7200000,litros,180,35000
+mezcal,Mezcal,Bebida,2022,10500000,litros,310,48000
+mezcal,Mezcal,Bebida,2023,11800000,litros,360,52000
+sotol,Sotol,Bebida,2010,80000,litros,2,1200
+sotol,Sotol,Bebida,2015,120000,litros,3,1500
+sotol,Sotol,Bebida,2020,180000,litros,4,1800
+sotol,Sotol,Bebida,2023,320000,litros,10,2800
+cafe_veracruz,Café Veracruz,Alimento,2010,52000,sacos 60kg,35,25000
+cafe_veracruz,Café Veracruz,Alimento,2015,38000,sacos 60kg,22,18000
+cafe_veracruz,Café Veracruz,Alimento,2020,36000,sacos 60kg,24,17000
+cafe_veracruz,Café Veracruz,Alimento,2023,47000,sacos 60kg,35,22000
+cafe_chiapas,Café Chiapas,Alimento,2010,135000,sacos 60kg,68,65000
+cafe_chiapas,Café Chiapas,Alimento,2015,98000,sacos 60kg,42,48000
+cafe_chiapas,Café Chiapas,Alimento,2020,105000,sacos 60kg,50,52000
+cafe_chiapas,Café Chiapas,Alimento,2023,125000,sacos 60kg,68,62000
+chile_habanero,Chile Habanero de Yucatán,Alimento,2010,12000,toneladas,8,15000
+chile_habanero,Chile Habanero de Yucatán,Alimento,2015,14500,toneladas,10,17000
+chile_habanero,Chile Habanero de Yucatán,Alimento,2020,13800,toneladas,11,16000
+chile_habanero,Chile Habanero de Yucatán,Alimento,2023,18500,toneladas,18,22000
+vainilla_papantla,Vainilla de Papantla,Alimento,2010,350,toneladas,18,8000
+vainilla_papantla,Vainilla de Papantla,Alimento,2015,420,toneladas,25,9500
+vainilla_papantla,Vainilla de Papantla,Alimento,2020,390,toneladas,26,8500
+vainilla_papantla,Vainilla de Papantla,Alimento,2023,540,toneladas,42,11500
+mango_ataulfo,Mango Ataulfo,Alimento,2010,85000,toneladas,45,25000
+mango_ataulfo,Mango Ataulfo,Alimento,2015,92000,toneladas,52,27000
+mango_ataulfo,Mango Ataulfo,Alimento,2020,88000,toneladas,55,26000
+mango_ataulfo,Mango Ataulfo,Alimento,2023,110000,toneladas,80,33000
+raicilla,Raicilla,Bebida,2019,120000,litros,3,1500
+raicilla,Raicilla,Bebida,2021,140000,litros,4,1700
+raicilla,Raicilla,Bebida,2023,220000,litros,8,2400
+bacanora,Bacanora,Bebida,2015,22000,litros,2,700
+bacanora,Bacanora,Bebida,2020,28000,litros,2,750
+bacanora,Bacanora,Bebida,2023,58000,litros,5,1300

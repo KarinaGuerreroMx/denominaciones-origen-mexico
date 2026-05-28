@@ -1,0 +1,23 @@
+id,nombre,fecha_decreto,año,categoria,tipo_evento,descripcion_evento
+bacanora,Bacanora,1969-12-31,1969,Bebida,Decreto inicial,Primera D.O. en México junto al Tequila
+tequila,Tequila,1969-12-31,1969,Bebida,Decreto inicial,Primer decreto para Jalisco
+tequila,Tequila,1977-01-01,1977,Bebida,Ampliación,Ampliación a 5 estados
+mezcal,Mezcal,1994-11-28,1994,Bebida,Decreto inicial,7 estados originales
+olinalá,Laca de Olinalá,1994-11-28,1994,Artesanía,Decreto inicial,Primera D.O. de artesanía en México
+talavera,Talavera,1997-08-26,1997,Artesanía,Decreto inicial,Cerámica de Puebla y Tlaxcala
+cafe_veracruz,Café Veracruz,2000-05-19,2000,Alimento,Decreto inicial,Primer café con D.O. en México
+yahualica,Chile Yahualica,2000-05-19,2000,Alimento,Decreto inicial,Chile de árbol de Jalisco y Zacatecas
+ambar_chiapas,Ámbar de Chiapas,2000-05-19,2000,Artesanía,Decreto inicial,Resina fósil de 22 millones de años
+sotol,Sotol,2002-08-06,2002,Bebida,Decreto inicial,Chihuahua, Coahuila y Durango
+cafe_chiapas,Café Chiapas,2003-08-27,2003,Alimento,Decreto inicial,Segundo café con D.O. en México
+mango_ataulfo,Mango Ataulfo,2003-08-27,2003,Alimento,Decreto inicial,Primer fruto fresco con D.O. en México
+charanda,Charanda,2003-08-27,2003,Bebida,Decreto inicial,Único destilado de caña con D.O.
+mezcal,Mezcal,2012-01-01,2012,Bebida,Ampliación,Se incorporan Guerrero y Michoacán
+chile_habanero,Chile Habanero de Yucatán,2008-10-10,2008,Alimento,Decreto inicial,Todo el estado de Yucatán protegido
+vainilla_papantla,Vainilla de Papantla,2009-03-05,2009,Alimento,Decreto inicial,La vainilla original mesoamericana
+arroz_morelos,Arroz de Morelos,2012-02-16,2012,Alimento,Decreto inicial,Cultivado en Morelos desde el siglo XVI
+cacao_grijalva,Cacao Grijalva,2016-08-29,2016,Alimento,Decreto inicial,Cacao fino de la cuenca del Grijalva
+mezcal,Mezcal,2018-01-01,2018,Bebida,Ampliación,Última ampliación territorial
+raicilla,Raicilla,2019-02-28,2019,Bebida,Decreto inicial,Reconocimiento tras décadas artesanal
+queso_cotija,Queso Cotija,2019-01-01,2019,Alimento,Decreto inicial,El queso más famoso de México
+cafe_pluma,Café Pluma,2020-01-01,2020,Alimento,Decreto inicial,D.O. más reciente de México

@@ -1,0 +1,20 @@
+id,nombre,categoria,año_decreto,estado_principal,estados_adicionales,num_municipios,latitud,longitud,materia_prima,exportacion_principal
+bacanora,Bacanora,Bebida,1969,Sonora,,35,29.0730,-110.9559,Agave Pacifica,Estados Unidos
+tequila,Tequila,Bebida,1969,Jalisco,"Michoacán, Tamaulipas, Nayarit, Guanajuato",181,20.8777,-103.8776,Agave tequilana Weber,Estados Unidos
+mezcal,Mezcal,Bebida,1994,Oaxaca,"Guerrero, Durango, San Luis Potosí, Zacatecas",570,16.8635,-96.7278,Diversas especies de agave,Europa
+olinalá,Laca de Olinalá,Artesanía,1994,Guerrero,,1,17.7781,-98.7369,Madera de lináloe,Europa
+talavera,Talavera,Artesanía,1997,Puebla,Tlaxcala,7,19.0414,-98.2063,Arcilla local,Europa
+cafe_veracruz,Café Veracruz,Alimento,2000,Veracruz,,82,19.1738,-96.1342,Coffea arabica,Estados Unidos
+yahualica,Chile Yahualica,Alimento,2000,Jalisco,Zacatecas,11,21.1817,-102.8919,Capsicum annuum,Nacional
+ambar_chiapas,Ámbar de Chiapas,Artesanía,2000,Chiapas,,7,16.7370,-92.6376,Resina fósil,Europa
+sotol,Sotol,Bebida,2002,Chihuahua,"Coahuila, Durango",142,28.6353,-106.0889,Dasylirion spp.,Estados Unidos
+cafe_chiapas,Café Chiapas,Alimento,2003,Chiapas,,77,16.7569,-93.1292,Coffea arabica,Europa
+mango_ataulfo,Mango Ataulfo,Alimento,2003,Chiapas,,13,15.1926,-92.2749,Mangifera indica,Estados Unidos
+charanda,Charanda,Bebida,2003,Michoacán,,16,19.5667,-102.0000,Caña de azúcar,Nacional
+chile_habanero,Chile Habanero de Yucatán,Alimento,2008,Yucatán,,106,20.7099,-89.0943,Capsicum chinense,Estados Unidos
+vainilla_papantla,Vainilla de Papantla,Alimento,2009,Veracruz,Puebla,38,20.4479,-97.3210,Vanilla planifolia,Europa
+arroz_morelos,Arroz de Morelos,Alimento,2012,Morelos,,22,18.6813,-99.1013,Oryza sativa,Nacional
+cacao_grijalva,Cacao Grijalva,Alimento,2016,Tabasco,,11,17.8333,-93.0000,Theobroma cacao,Europa
+raicilla,Raicilla,Bebida,2019,Jalisco,Nayarit,17,20.5833,-104.8333,Agave maximiliana,Europa
+queso_cotija,Queso Cotija,Alimento,2019,Michoacán,Jalisco,55,19.8167,-102.7000,Leche de vaca,Nacional
+cafe_pluma,Café Pluma,Alimento,2020,Oaxaca,,30,15.9009,-96.8108,Coffea arabica,Europa

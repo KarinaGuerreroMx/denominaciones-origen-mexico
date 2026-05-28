@@ -1,0 +1,32 @@
+estado,num_do,categoria_principal,latitud_centroide,longitud_centroide,region
+Jalisco,3,Bebida,20.6597,-103.3496,Occidente
+Chiapas,4,Alimento,16.7569,-93.1292,Sur
+Oaxaca,2,Bebida,17.0732,-96.7266,Sur
+Veracruz,2,Alimento,19.1738,-96.1342,Golfo
+Michoacán,3,Bebida,19.5664,-101.7068,Occidente
+Chihuahua,1,Bebida,28.6353,-106.0889,Norte
+Coahuila,1,Bebida,27.0587,-101.7068,Norte
+Durango,2,Bebida,24.0277,-104.6532,Norte
+Sonora,1,Bebida,29.0730,-110.9559,Noroeste
+Guerrero,2,Artesanía,17.4392,-99.5451,Sur
+Puebla,2,Artesanía,19.0414,-98.2063,Centro
+Yucatán,1,Alimento,20.7099,-89.0943,Sureste
+Tabasco,1,Alimento,17.8333,-93.0000,Golfo
+Morelos,1,Alimento,18.6813,-99.1013,Centro
+Nayarit,1,Bebida,21.7514,-104.8455,Occidente
+Tamaulipas,1,Bebida,24.2669,-98.8363,Norte
+Guanajuato,2,Bebida,21.0190,-101.2574,Centro-Norte
+Zacatecas,2,Bebida,22.7709,-102.5832,Centro-Norte
+San Luis Potosí,1,Bebida,22.1565,-100.9855,Centro-Norte
+Tlaxcala,1,Artesanía,19.3182,-98.2375,Centro
+Aguascalientes,0,Sin D.O.,21.8853,-102.2916,Centro-Norte
+Baja California,0,Sin D.O.,30.8406,-115.2838,Noroeste
+Baja California Sur,0,Sin D.O.,25.1907,-110.3089,Noroeste
+Campeche,0,Sin D.O.,19.8301,-90.5349,Sureste
+Colima,0,Sin D.O.,19.2452,-103.7241,Occidente
+Ciudad de México,0,Sin D.O.,19.4326,-99.1332,Centro
+Hidalgo,0,Sin D.O.,20.0911,-98.7624,Centro
+Estado de México,0,Sin D.O.,19.3590,-99.6593,Centro
+Nuevo León,0,Sin D.O.,25.5922,-99.9962,Norte
+Quintana Roo,0,Sin D.O.,19.1817,-88.4791,Sureste
+Sinaloa,0,Sin D.O.,25.0444,-107.3898,Noroeste
